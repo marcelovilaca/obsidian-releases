@@ -26605,5 +26605,12 @@
     "author": "Joey Clancy",
     "description": "This plugin has not been manually reviewed by Obsidian staff. RemNote-style inline flashcard syntax with optional spaced repetition.",
     "repo": "clancyj11/simple-flashcards"
-  }
+  },
+  {
+    "id": "new-video-project-launcher",
+    "name": "New Video Project Launcher",
+    "author": "Marcelo Vilaça",
+    "description": "Adds one-click launch commands for creating new video, livestream, and guest project folders from a local template.",
+    "repo": "marcelovilaca/obsidian-video-episode-setup"
+  }  
 ]
